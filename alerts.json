@@ -1,0 +1,38 @@
+
+[
+  {
+    "id": 1,
+    "priority": "🔴",
+    "message": "Critical: Missing beef receipt from KO_Meats_Material_Flow.json. Audit required.",
+    "timestamp": "2026-03-22T10:15:00Z",
+    "source": "scanner.js"
+  },
+  {
+    "id": 2,
+    "priority": "🟡",
+    "message": "Warning: Mill financial projections for Q2 2026 are overdue.",
+    "timestamp": "2026-03-22T09:30:00Z",
+    "source": "scanner.js"
+  },
+  {
+    "id": 3,
+    "priority": "🔵",
+    "message": "Info: New data available in Lesotho_Ancestral_Vault_Mirror.",
+    "timestamp": "2026-03-22T08:00:00Z",
+    "source": "Titan-Recon.ps1"
+  },
+  {
+    "id": 4,
+    "priority": "🟡",
+    "message": "Warning: Discrepancy detected in Comprehensive Financial Projections.xlsx.",
+    "timestamp": "2026-03-21T18:00:00Z",
+    "source": "scanner.js"
+  },
+  {
+    "id": 5,
+    "priority": "🔴",
+    "message": "Critical: KO Meats material flow data ingestion has failed for 3 hours.",
+    "timestamp": "2026-03-22T12:00:00Z",
+    "source": "Titan_Daemon.ps1"
+  }
+]

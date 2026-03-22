@@ -1,0 +1,37 @@
+version: '3.8'
+services:
+  dynasty-dashboard:
+    build: .
+    ports:
+      - "3000:8000"
+      - "8001:8000"
+    volumes:
+      - type: bind
+        source: /d/Ninja OS Universe/05_Akashic
+        target: /app/akashic_records
+    environment:
+      NODE_ENV: production
+    restart: always
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  dynasty-scanner:
+    build: .
+    command: node dynasty-scanner.js
+    volumes:
+      - type: bind
+        source: /d/Ninja OS Universe
+        target: /universe
+    restart: always
+
+  dynasty-news:
+    build: .
+    command: node news.js
+    restart: always
+    environment:
+      - NODE_ENV=production
+      - API_KEY=your-secret-api-key # Change this in production
+      - CHOKIDAR_USEPOLLING=true # Helps with file watching in Docker
